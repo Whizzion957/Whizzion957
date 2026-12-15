@@ -90,3 +90,14 @@ Hi, I'm Aadit. I'm a final-year CS student at IIT Roorkee, and this past summer 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Whizzion957/Whizzion957/output/github-snake-dark.svg" />
 </p>
+
+
+### Programming Stats
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Whizzion957/Whizzion957/stats/cf-card.svg" />
+</p>
+
+### Contribution Graph
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Whizzion957/Whizzion957/stats/profile-night-green.svg" />
+</p>
