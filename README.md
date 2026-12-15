@@ -21,7 +21,8 @@
 ### About
 Hi, I'm Aadit. I'm a final-year CS student at IIT Roorkee, and this past summer I interned at Google, where I built a tool that helps teams move their AI agents onto a new evaluation framework. Most of what I like working on sits somewhere between machine learning, security and backend systems. When I'm not building something, I'm usually solving problems on Codeforces.
 
-- Interned at Google (Summer 2026), working on agent evaluation tooling
+- Interned at Google (Summer 2026), working on agent evaluation tooling & automation
+- Built VulGuard, a VS Code extension that finds and fixes C/C++ vulnerabilities using a QLoRA-tuned 14B Qwen2.5-Coder model
 - Built an SDN-based DDoS detection system that reached 99.87% accuracy on 2.6M traffic flows
 - Working on English-to-Hindi translation that keeps sarcasm intact
 - Published a paper in IEEE Transactions on Industrial Informatics (2026) on secure over-the-air updates for autonomous vehicles
