@@ -65,11 +65,11 @@ Hi, I'm Aadit. I'm a final-year CS student at IIT Roorkee, and this past summer 
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/Whizzion957/india-sde-job-alerts">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=india-sde-job-alerts&theme=tokyonight&hide_border=true" />
-  </a>
   <a href="https://github.com/utkarshk-iitr/Over-The-Air">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=utkarshk-iitr&repo=Over-The-Air&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/Whizzion957/india-sde-job-alerts">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=india-sde-job-alerts&theme=tokyonight&hide_border=true" />
   </a>
 </p>
 
