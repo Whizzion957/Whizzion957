@@ -14,27 +14,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # 3D contribution graph (pin to the latest release tag from the repo)
+      # Replace @latest with a real release tag from the action's Releases page
       - uses: yoshi389111/github-profile-3d-contrib@latest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: Whizzion957
 
-      # Custom Codeforces card
       - run: python .github/scripts/cf_card.py
 
-      - uses: actions/checkout@v4
-        with:
-          ref: output
-          path: out
-
-      - name: Publish to output branch
+      - name: Publish to stats branch
         run: |
+          mkdir out
           cp profile-3d-contrib/*.svg out/
           cp cf-card.svg out/
           cd out
+          git init -b stats
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add .
-          git diff --cached --quiet || git commit -m "Update stats"
-          git push
+          git commit -m "Update stats"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" stats
