@@ -58,10 +58,10 @@ Hi, I'm Aadit. I'm a final-year CS student at IIT Roorkee, and this past summer 
 ### Featured Projects
 <p align="center">
   <a href="https://github.com/Whizzion957/CP.IITR">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=CP.IITR&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=CP.IITR&theme=tokyonight&hide_border=true&v=2" />
   </a>
   <a href="https://github.com/Whizzion957/Pragmatic-Signal-Aware-Neural-Machine-Translation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=Pragmatic-Signal-Aware-Neural-Machine-Translation&theme=tokyonight&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Whizzion957&repo=Pragmatic-Signal-Aware-Neural-Machine-Translation&theme=tokyonight&hide_border=true&v=2" />
   </a>
 </p>
 <p align="center">
