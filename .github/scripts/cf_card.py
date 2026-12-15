@@ -1,6 +1,6 @@
 import json, urllib.request, urllib.parse
 
-HANDLE = "._sus404_"
+HANDLE = "._sus404_."
 url = "https://codeforces.com/api/user.info?handles=" + urllib.parse.quote(HANDLE)
 u = json.load(urllib.request.urlopen(url))["result"][0]
 
